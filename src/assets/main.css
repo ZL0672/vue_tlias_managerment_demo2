@@ -1,0 +1,51 @@
+:root {
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  color: #25364a;
+  background: #f4f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --color-primary: #21779a;
+  --color-primary-soft: #e6f3f6;
+  --color-ink: #25364a;
+  --color-muted: #8291a2;
+  --color-border: #e7edf3;
+  --color-page: #f4f7fb;
+  --radius-card: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-page);
+  font-size: 14px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  color: #fff;
+  background: #21779a;
+}
+
+.el-button:hover {
+  filter: brightness(0.98);
+}
+
+.eyebrow {
+  color: var(--color-primary);
+}
