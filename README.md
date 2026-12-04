@@ -29,6 +29,8 @@ npm run preview
 
 将项目推送到 GitHub 仓库并启用 Actions。`.github/workflows/deploy.yml` 会在推送到 `main` 或手动触发时构建并发布。Vite 会根据 Actions 的 `GITHUB_REPOSITORY` 自动使用仓库子路径；Vue Router 使用 hash 路由，支持静态托管和直接刷新。
 
+部署地址：https://zl0672.github.io/vue_tlias_managerment_demo2/
+
 背景音乐文件位于 `public/audio/二十二(伴奏).mp3`。将网站公开发布前，请确认该音频允许公开传播；如无相应许可，请换用可公开使用的音乐文件。
 
 完整课程设计说明见 [课程设计报告.md](./课程设计报告.md)。
