@@ -24,11 +24,14 @@ const toggleMusic = async () => {
 
 <template>
   <section class="home-page">
-    <img
-      class="home-image"
-      src="../../assets/index.png"
-      alt="教学后台功能概览图"
-    />
+    <div class="home-visual">
+      <img
+        class="home-image"
+        src="../../assets/index.png"
+        alt="教学后台功能概览图"
+      />
+      <span class="overview-badge">功能总览</span>
+    </div>
     <div class="music-controls">
       <span>首页背景音乐</span>
       <el-button type="primary" plain @click="toggleMusic">
@@ -54,11 +57,27 @@ const toggleMusic = async () => {
   margin: 0 auto;
 }
 
+.home-visual {
+  position: relative;
+}
+
 .home-image {
   display: block;
   width: 100%;
   height: auto;
   object-fit: contain;
+}
+
+.overview-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(33, 119, 154, 0.92);
+  font-size: 13px;
+  font-weight: 600;
 }
 
 .music-controls {
